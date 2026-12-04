@@ -11,3 +11,5 @@ Versión liviana (menos memoria):
 - GTR 4: `qr-lite-gtr4.png`
 
 Versión de prueba sin animación (GTR 4 New): `qr-fija-gtr4new.png`
+
+Pruebas de diagnóstico (GTR 4 New): `qr-prueba-1.png`, `qr-prueba-2.png`, `qr-prueba-3.png`
