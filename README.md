@@ -11,3 +11,5 @@ Las demás carpetas y QR son versiones anteriores y pruebas de diagnóstico.
 **Versión 1.2** (premio por meta, AOD nuevo, más contraste)
 - Con atajos táctiles: `qr-v2t-gtr4new.png`
 - Sin atajos: `qr-v2-gtr4new.png`
+
+**Versión 1.3** (PAI y calorías): `qr-v3-gtr4new.png`
