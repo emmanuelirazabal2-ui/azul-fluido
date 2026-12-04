@@ -13,3 +13,5 @@ Las demás carpetas y QR son versiones anteriores y pruebas de diagnóstico.
 - Sin atajos: `qr-v2-gtr4new.png`
 
 **Versión 1.3** (PAI y calorías): `qr-v3-gtr4new.png`
+
+**Versión 1.4** (aura según el pulso, números más gruesos): `qr-v4-gtr4new.png`
