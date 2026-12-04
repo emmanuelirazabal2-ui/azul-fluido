@@ -7,3 +7,7 @@ Instalación: app Zepp → Perfil → tu reloj → Modo desarrollador → escane
 - GTR 4 (466×466): `qr-final-gtr4.png`
 
 Las demás carpetas y QR son versiones anteriores y pruebas de diagnóstico.
+
+**Versión 1.2** (premio por meta, AOD nuevo, más contraste)
+- Con atajos táctiles: `qr-v2t-gtr4new.png`
+- Sin atajos: `qr-v2-gtr4new.png`
