@@ -17,3 +17,5 @@ Las demás carpetas y QR son versiones anteriores y pruebas de diagnóstico.
 **Versión 1.4** (aura según el pulso, números más gruesos): `qr-v4-gtr4new.png`
 
 **App Gym** (mini app): `qr-gym-gtr4new.png`
+
+**Versión 1.5** (arcos y aura que se actualizan): `azul-fluido-v5-gtr4new.zpk`
